@@ -10,7 +10,7 @@
 
 - 🌱 I’m currently learning **React & Next JS**
 
-- 👨‍💻 All of my projects are available at [https://ammad-portfolio-two.vercel.app/](https://ammad-portfolio-two.vercel.app/)
+- 👨‍💻 All of my projects are available at ([https://ammad-portfolio-two.vercel.app/](https://ammadportfolio.vercel.app/))
 
 - 📫 How to reach me **ammad0598@gmail.com**
 
